@@ -1,0 +1,77 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #ff0000; 
+    color: #fff;
+    margin: 0;
+    padding: 0;
+    background-image: url('https://i.ibb.co/5hFZ2bF/blue-daisy.png'); 
+    background-repeat: repeat; 
+    background-size: 100px 100px;
+    overflow-x: hidden;
+}
+
+header {
+    background-color: #b20000; 
+    color: white;
+    padding: 20px 0;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    margin-top: 20px;
+    cursor: pointer;
+    background-color: #ff5050; 
+    color: white;
+    border: none;
+    border-radius: 8px;
+}
+
+button:hover {
+    background-color: #ff9999; 
+}
+
+input[type="text"] {
+    padding: 8px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    margin-top: 10px;
+}
+
+/* Kalp animasyonu */
+.kalp {
+    position: absolute;
+    bottom: 0;
+    width: 25px;
+    height: 25px;
+    background: red;
+    transform: rotate(-45deg);
+    animation: yukari 3s linear forwards;
+}
+
+.kalp::before,
+.kalp::after {
+    content: "";
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    background: red;
+    border-radius: 50%;
+}
+
+.kalp::before {
+    top: -12.5px;
+    left: 0;
+}
+
+.kalp::after {
+    top: 0;
+    left: 12.5px;
+}
+
+@keyframes yukari {
+    0% { bottom: 0; opacity: 1; }
+    100% { bottom: 300px; opacity: 0; }
+}
